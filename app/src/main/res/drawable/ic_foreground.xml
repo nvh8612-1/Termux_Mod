@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="108dp"
+    android:width="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Dấu nhắc lệnh ">" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,40 h8 l16,14 l-16,14 h-8 l16,-14 z" />
+
+    <!-- Gạch dưới "_" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,66 h20 v6 h-20 z" />
+
+    <!-- Tia sét vàng (biểu tượng Mod) -->
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M72,22 l-14,22 h10 l-6,18 l16,-24 h-10 z" />
+</vector>

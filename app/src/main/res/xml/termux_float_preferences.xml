@@ -1,0 +1,25 @@
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <SwitchPreferenceCompat
+        app:key="float_window_enabled"
+        app:title="Bật cửa sổ nổi"
+        app:summary="Hiển thị terminal trong cửa sổ nổi, shell vẫn chạy khi ẩn"
+        app:defaultValue="false" />
+
+    <SwitchPreferenceCompat
+        app:key="float_power_saving"
+        app:title="Tiết kiệm pin"
+        app:summary="Không đưa Termux vào danh sách miễn tối ưu pin, để Android có thể tạm ngủ tiến trình khi cửa sổ ẩn"
+        app:defaultValue="false" />
+
+    <Preference
+        app:key="float_shizuku_grant"
+        app:title="Cấp quyền qua Shizuku"
+        app:summary="Cấp quyền overlay và bỏ tối ưu pin cho Termux bằng đặc quyền Shizuku" />
+
+    <Preference
+        app:title="@string/termux_debugging_preferences_title"
+        app:summary="@string/termux_debugging_preferences_summary"
+        app:fragment="com.termux.app.fragments.settings.termux_float.DebuggingPreferencesFragment"/>
+
+</PreferenceScreen>
